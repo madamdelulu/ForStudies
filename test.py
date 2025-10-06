@@ -1,3 +1,5 @@
+print("Welcome to the Python mini test! 🤓")
+# Added by Anita for pull request test
 print ('This is a simple test! Lets test your knowledge')
 print()
 
@@ -30,5 +32,14 @@ if ans3 == '2':
     res3 = True
 print(res3)
 print()
+total = 3
+score = res1 + res2 + res3
+percent = (score / total) * 100
+print("You got", percent, "% correct!")
+# By Anita :)
+print("Thank you for completing the quiz!")
+
+
+# Added by Anita for pull request test
 
 print ('Test is completed! Number of correct answers: ', res1+res2+res3)
